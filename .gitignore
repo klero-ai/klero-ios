@@ -1,0 +1,17 @@
+# Build
+.build/
+DerivedData/
+
+# Xcode user data
+xcuserdata/
+*.xccheckout
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.moved-aside
+*.hmap
+*.ipa
+
+# macOS
+.DS_Store
